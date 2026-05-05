@@ -1,0 +1,50 @@
+﻿body {padding: 0; margin: 0; background: #fff; font: normal 12px/18px Arial, sans serif, Helvetica; color: #474747;}
+a {outline:none;}
+input, button, textarea, select {padding: 0; margin: 0; font: normal 12px/18px Arial, sans serif, Helvetica; color: #474747; border:1px solid #7f9db9 !important; }
+
+h1.pagetitle {
+color:#55AD23;
+font-family:Arial,sans serif,Helvetica;
+font-size:24px;
+font-weight:normal;
+line-height:26px;
+margin:0;
+padding:8px 0 10px;
+}
+
+fieldset {margin:5px 0;}
+
+legend {
+color:#000080;
+font-family:Arial,sans serif,Helvetica;
+font-size:14px;
+font-weight:bold;
+}
+
+
+.forms {padding:10px;}
+.forms div {padding:10px 0 5px 0;}
+.forms div.note {padding-left:5px;}
+.forms div label {display:inline-block; width:150px; font-weight:bold; font-size:}
+.forms input[type='text']  {width: 200px; height:20px;}
+.forms input[type='password'] {width: 200px; height:20px;}
+.forms select {width: 200px; height:20px;}
+.forms a.forgot {color:#55AD23;}
+.forms input.txtsmall  {width: 50px;}
+.forms {padding: 0; margin: 0;}
+.forms textarea {width: 100%; height: 86px; border: 0; overflow: auto; background: #ECF6FC;}
+.forms .button {font: bold 12px Arial; padding:2px 4px; text-align: center; color: #fff; text-decoration: none; background:#f85000; border: 0 !important;}
+
+.account_form table td {padding-right:20px;}
+.red {color:#ff0000;}
+.small {width:50px !important;}
+.small2 {width:90px !important;}
+.med {width:120px !important;}
+.med2 {width:150px !important;}
+.long {width:240px !important;}
+.txtbox {width:400px !important;}
+div.terms {height:150px; overflow:auto;}
+
+
+.forms div.cr_disclimer {padding-left:5px;}
+

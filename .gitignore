@@ -1,0 +1,74 @@
+# Build results
+bin/
+obj/
+*.user
+*.userprefs
+
+# Visual Studio cache/options
+.vs/
+.vscode/
+*.suo
+*.sln.docstates
+*.sln.user
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# Build folders and temporary files
+_UpgradeReport_Files/
+UpgradeLog*.htm
+UpgradeLog*.xml
+Backup/
+
+# NuGet
+packages/
+*.nupkg
+*.snupkg
+.nuget/
+
+# ReSharper
+.idea/
+*.resharper
+*.resharper.user
+*.DotSettings.user
+
+# Local user-specific files
+*.local
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+*.bak
+*.swp
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Node (if using npm/gulp for web assets)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Project-specific build artifacts
+CityCredit/bin/
+CityCredit/obj/
+CityCredit/Web References/
+CityCredit/view/obj/
+CityCredit/view/bin/
+
+# Database files
+*.mdf
+*.ldf
+*.ndf
+
+# Publish profiles (optional - uncomment if you want to ignore these)
+# *.pubxml
+# *.publishproj
+
+# IIS
+PublishProfiles/

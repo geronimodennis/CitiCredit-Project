@@ -1,0 +1,40 @@
+﻿#content
+{
+  width: 1000px;
+  margin: 0px auto;
+  text-align: left;
+}
+
+.titleFieldset
+{
+    width:900px;
+    margin:0px auto;
+}
+
+.txtBackGround
+{
+    background:url("../images/textbox_background.gif") repeat scroll 0 0 transparent;
+    border:0 none !important;
+    height:18px;
+    padding:6px 2px;
+    width:176px;
+}
+
+.btnLogIn
+{
+    background:url("../images/btnLogIn.gif") repeat scroll 0 0 transparent;
+    border:0 none !important;
+    color:#606060;
+    font-size:13px;
+    font-weight:bold;
+    height:30px;
+    margin:10px 0 4px;
+    padding:5px 0;
+    text-align:center;
+    width:90px;
+}
+
+.btnImageBorder
+{
+    border:0 none;
+}

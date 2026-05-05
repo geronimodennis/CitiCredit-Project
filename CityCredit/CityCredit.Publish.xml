@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<publishData>
+  <publishProfile publishUrl="C:\Users\dennis\Desktop\citi" deleteExistingFiles="False" ftpAnonymousLogin="False" ftpPassiveMode="True" msdeploySite="" msdeploySiteID="" msdeployRemoteSitePhysicalPath="" msdeployAllowUntrustedCertificate="False" msdeploySkipExtraFilesOnServer="True" msdeployMarkAsApp="False" profileName="Profile1" publishMethod="FileSystem" replaceMatchingFiles="True" userName="" savePWD="False" userPWD="" SelectedForPublish="True">
+    <file relUrl="view/Styles/landlord.css" publishTime="11/30/2010 14:14:16" />
+    <file relUrl="bin/CitiCredit.dll" publishTime="12/14/2010 07:05:52" />
+    <file relUrl="view/Privacy.aspx" publishTime="11/16/2010 08:27:06" />
+    <file relUrl="view/Images/employmentsignupbar.jpg" publishTime="11/24/2010 05:18:39" />
+    <file relUrl="view/Images/login.jpg" publishTime="11/24/2010 05:42:11" />
+    <file relUrl="view/Landlord/manage/ManageProperty.aspx" publishTime="12/01/2010 06:53:01" />
+    <file relUrl="Site.Master" publishTime="11/30/2010 14:11:29" />
+    <file relUrl="view/Styles/Site.css" publishTime="11/30/2010 14:16:55" />
+    <file relUrl="view/Landlord/OrderCreditReport.aspx" publishTime="11/30/2010 14:20:37" />
+    <file relUrl="view/Landlord/EditProperty.aspx" publishTime="11/30/2010 13:06:12" />
+    <file relUrl="view/Account/ChangePasswordSuccess.aspx" publishTime="11/30/2010 13:06:13" />
+    <file relUrl="view/Agent/Manage/WebForm1.aspx" publishTime="12/14/2010 07:05:25" />
+    <file relUrl="view/Images/signup.png" publishTime="11/16/2010 00:32:47" />
+    <file relUrl="view/Account/ChangePassword.aspx" publishTime="11/30/2010 13:06:13" />
+    <file relUrl="bin/CitiCredit.pdb" publishTime="12/14/2010 07:05:52" />
+    <file relUrl="view/Account/Web.config" publishTime="10/26/2010 10:44:05" />
+    <file relUrl="view/Images/menu2.gif" publishTime="11/16/2010 04:48:50" />
+    <file relUrl="view/Landlord/EditProfile.aspx" publishTime="11/30/2010 13:06:12" />
+    <file relUrl="view/Agent/Manage/ManageApplicantAccount.aspx" publishTime="11/30/2010 08:37:38" />
+    <file relUrl="view/About.aspx" publishTime="11/30/2010 13:06:13" />
+    <file relUrl="view/Landlord/manage/ManageApplication.aspx" publishTime="12/01/2010 08:07:32" />
+    <file relUrl="view/Images/image3.jpg" publishTime="11/25/2010 07:00:14" />
+    <file relUrl="view/Account/Login.aspx" publishTime="11/30/2010 14:18:39" />
+    <file relUrl="view/Scripts/jquery-1.4.1.js" publishTime="10/26/2010 10:44:05" />
+    <file relUrl="Default.aspx" publishTime="11/30/2010 14:18:43" />
+    <file relUrl="view/Utilities/TestPage1.aspx" publishTime="11/30/2010 13:06:12" />
+    <file relUrl="view/Landlord/EditOrder.aspx" publishTime="11/30/2010 13:06:12" />
+    <file relUrl="view/Scripts/jquery-1.4.1.min.js" publishTime="10/26/2010 10:44:05" />
+    <file relUrl="view/Images/image1.jpg" publishTime="11/25/2010 06:59:45" />
+    <file relUrl="view/Styles/register.css" publishTime="11/24/2010 06:01:35" />
+    <file relUrl="view/Images/btnLogIn.gif" publishTime="11/16/2010 01:27:31" />
+    <file relUrl="view/Scripts/jquery-1.4.1-vsdoc.js" publishTime="10/26/2010 10:44:05" />
+    <file relUrl="view/Agent/Agent.aspx" publishTime="11/30/2010 13:06:12" />
+    <file relUrl="view/Admin/Users.aspx" publishTime="11/30/2010 13:06:12" />
+    <file relUrl="view/control/ApplicationTenant.ascx" publishTime="11/16/2010 08:14:37" />
+    <file relUrl="view/Images/textbox_background.gif" publishTime="11/15/2010 23:23:22" />
+    <file relUrl="view/Images/image2.jpg" publishTime="11/25/2010 07:00:01" />
+    <file relUrl="view/Global.asax" publishTime="11/16/2010 08:03:52" />
+    <file relUrl="Web.config" publishTime="12/14/2010 07:05:53" />
+    <file relUrl="view/Images/logo.gif" publishTime="11/05/2010 23:52:51" />
+    <file relUrl="view/Landlord/Landlord.aspx" publishTime="11/30/2010 13:06:12" />
+    <file relUrl="view/Landlord/OrderCreditReportGroup.aspx" publishTime="12/01/2010 10:23:57" />
+    <file relUrl="view/Terms.aspx" publishTime="11/16/2010 08:27:06" />
+    <file relUrl="view/Styles/objectstyle.css" publishTime="11/16/2010 08:17:59" />
+    <file relUrl="view/Images/image4.jpg" publishTime="11/25/2010 07:00:27" />
+    <file relUrl="view/Landlord/AddProperty.aspx" publishTime="12/01/2010 07:57:23" />
+    <file relUrl="view/Account/Register.aspx" publishTime="11/30/2010 13:53:50" />
+  </publishProfile>
+</publishData>

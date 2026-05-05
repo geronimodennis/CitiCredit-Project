@@ -1,0 +1,95 @@
+﻿body {
+}
+
+.wholePortion
+{
+    float: left;
+    width: 100%;
+    text-align: center;        
+} 
+
+.leftPortion
+{
+    float: left;
+    width: 20%;
+    margin-left: 5%; 
+    text-align: left;               
+} 
+
+.rightPortion
+{
+    float: left;
+    width: 75%;    
+    text-align: left;          
+}      
+
+ul 
+{
+    list-style: none;
+    margin: 0px auto;  
+    padding: 0;   
+}
+
+ul li
+{
+    margin:0;
+    padding:0;
+}
+
+/* =-=-=-=-=-=-=-[Menu Two]-=-=-=-=-=-=-=- */
+
+#menu2 {
+        width: 200px;
+        border-style: solid solid none solid;
+        border-color: #677D92;        
+        border-width: 1px;
+        margin: 10px;
+        }
+
+#menu2 li a {
+        height: 32px;
+          voice-family: "\"}\"";
+          voice-family: inherit;
+          height: 24px;
+        text-decoration: none;
+        }
+
+#menu2 li a:link, #menu2 li a:visited
+{
+    color: #fff;
+    display: block;
+    background: url(../images/menu2.gif);
+    padding: 8px 0 0 10px;
+}
+
+#menu2 li a:hover, #menu2 li #current
+{
+    color: #283A50;
+    background: url(../images/menu2.gif) 0 -32px;
+    padding: 8px 0 0 10px;
+}
+
+#menu2 li a:active
+{
+    color: #283A50;
+    background: url(../images/menu2.gif) 0 -64px;
+    padding: 8px 0 0 10px;
+}
+        
+.button {
+    background:none repeat scroll 0 0 #F85000;
+    border:0 none !important;
+    color:#FFFFFF;
+    font:bold 12px Arial;
+    padding:2px 4px;
+    text-align:center;
+    text-decoration:none;
+}
+
+.question 
+{
+    width:100%; 
+    float:left; 
+    font-size:small; 
+    font-weight:bold;
+}

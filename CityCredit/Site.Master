@@ -1,0 +1,74 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site.master.cs" Inherits="CitiCredit.SiteMaster" %>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en">
+<head runat="server">
+    <title></title>
+    <link href="view/Styles/Site.css" rel="stylesheet" type="text/css" />
+    <asp:ContentPlaceHolder ID="HeadContent" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form runat="server">
+    <div class="page">
+        <div class="header">
+            <div class="titleLeft">
+                <img height="57" width="611" src="view/Images/logo.gif" alt="Tenant Credit Checking"/>
+            </div>
+            <div class="titleRight"> 
+                <asp:LoginName id="lonWelcomeName" FormatString="Welcome {0}!" Runat="server" Font-Bold="True" ForeColor="White" Font-Size="Medium" />&nbsp&nbsp;&nbsp;&nbsp;              
+                <asp:LoginStatus ID="LoginStatus1" runat="server" LoginText="Sign In" LogoutText="Sign Out" LogoutPageUrl="~/view/Default.aspx" 
+                    LogoutAction="Redirect" ForeColor="White" Font-Size="Small" />&nbsp&nbsp;&nbsp;&nbsp;
+                <h2 style="color: White;">
+                    Welcome to CITI CREDIT Test Site! <span style="font-size: 14px;">Put Banner Ads </span><span style="font-size: 12px;">here, if any.</span>
+                </h2>
+            </div>            
+            <div class="clear hideSkiplink">
+                <asp:Menu ID="NavigationMenu" runat="server" CssClass="menu" EnableViewState="false" IncludeStyleBlock="false" Orientation="Horizontal" 
+                    Font-Bold="True" ViewStateMode="Disabled">
+                    <Items>
+                        <asp:MenuItem NavigateUrl="~/Default.aspx" Text="Home"/>
+                        <asp:MenuItem NavigateUrl="~/view/About.aspx" Text="About" ToolTip="Click to see what is on this site." />                        
+                        <asp:MenuItem NavigateUrl="~/view/Agent/Agent.aspx" Text="Agent" ToolTip="Click to go to page." />
+                        <asp:MenuItem NavigateUrl="~/view/Admin/Users.aspx" Text="Administrator" ToolTip="Click to go to page." />
+                        <asp:MenuItem NavigateUrl="~/view/Utilities/TestPage1.aspx" Text="Testing" ToolTip="Click to test." />                                               
+                        <asp:MenuItem NavigateUrl="~/view/Account/Register.aspx" Text="Register" ToolTip="Click to register with this site." />
+                        <asp:MenuItem NavigateUrl="~/view/Account/Login.aspx" Text="Login" ToolTip="Click to sign in." />                        
+                    </Items>
+                </asp:Menu>
+            </div>
+        </div>
+        <div class="main">
+            <asp:ContentPlaceHolder ID="MainContent" runat="server"/>
+        </div>
+        <div class="clear">
+        </div>
+        <div class="footer">                     
+            <p>               
+                <asp:HyperLink ID="lnkTerms" runat="server" NavigateUrl="~/view/Terms.aspx" EnableViewState="False">Terms and Conditions</asp:HyperLink> | 
+                <asp:HyperLink ID="lnkPrivacy" runat="server" NavigateUrl="~/view/Privacy.aspx" EnableViewState="False">Privacy Statement</asp:HyperLink>            
+            </p>
+            <p>
+                Copyright &copy; 2010 <b>CITI CREDIT</b>&trade; All Rights Reserved 
+            </p>    
+        </div>
+    </div>    
+    </form>
+
+    <script type="text/javascript" src="Scripts/jquery-1.4.1.min.js"></script>
+	<script type="text/javascript" src="Scripts/jquery.innerfade.js"></script>
+	<script type="text/javascript">
+	    $(document).ready(
+		    function () {
+		        $('ul#portfolio').innerfade({
+		            speed: 1000,
+		            timeout: 5000,
+		            type: 'sequence',
+		            containerheight: '300px'
+		        });
+
+		    });
+    </script>
+
+</body>
+</html>
